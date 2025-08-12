@@ -1,0 +1,15 @@
+function generateOrderID() {
+  const prefix = "ORD";
+  const timestamp = Date.now();
+  const random = Math.floor(1000 + Math.random() * 9000);
+
+  return `${prefix}-${timestamp}-${random}`;
+}
+
+
+
+
+module.exports = { generateOrderID };
+
+
+

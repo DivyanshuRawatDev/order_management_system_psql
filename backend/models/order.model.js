@@ -26,6 +26,7 @@ const { pool } = require("../database/db");
 
 async function createOrderTable() {
   try {
+    // -------- This is the AI part ----------
     await pool.query(`
       DO $$
       BEGIN
@@ -34,6 +35,7 @@ async function createOrderTable() {
         END IF;
       END$$;
     `);
+    //------------END----------------
 
     await pool.query(`
       CREATE TABLE IF NOT EXISTS orders (
